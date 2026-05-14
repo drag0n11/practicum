@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ЖК «URAL» — квартиры комфорт-класса в Краснодаре. Собственный детсад, парковка, акции и ипотека от 20 422 ₽/мес." />
+  <title>ЖК «URAL» — квартиры комфорт-класса в Краснодаре</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="liquid-backdrop" aria-hidden="true">
+    <span class="liquid-backdrop__blob liquid-backdrop__blob--a"></span>
+    <span class="liquid-backdrop__blob liquid-backdrop__blob--b"></span>
+    <span class="liquid-backdrop__blob liquid-backdrop__blob--c"></span>
+  </div>
+  <div class="page">
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="ЖК URAL — на главную">
+        <span class="logo__mark">URAL</span>
+        <span class="logo__sub">Жилой комплекс</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <a class="nav__link" href="#advantages">Преимущества</a>
+        <a class="nav__link" href="#promo">Акции</a>
+        <a class="nav__link" href="#flats">Планировки</a>
+        <a class="nav__link" href="#location">Расположение</a>
+        <a class="nav__link" style="display:none" href="#lead">Заявка</a>
+      </nav>
+      <div class="header__actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Светлая тема. Нажмите для переключения на тёмную"
+        >
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__thumb"></span>
+          </span>
+          <span class="theme-toggle__label" aria-hidden="true">Тема</span>
+        </button>
+        <a class="link-phone" href="tel:+78002220808">8 (800) 222‑08‑08</a>
+        <a class="btn btn--small btn--primary" href="#lead">Оставить заявку</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a class="mobile-menu__link" href="#advantages">Преимущества</a>
+      <a class="mobile-menu__link" href="#promo">Акции</a>
+      <a class="mobile-menu__link" href="#flats">Планировки</a>
+      <a class="mobile-menu__link" href="#location">Расположение</a>
+      <a class="mobile-menu__link" href="#lead">Заявка</a>
+      <a class="mobile-menu__tel" href="tel:+78002220808">8 (800) 222‑08‑08</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- A — Attention -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" role="img" aria-label="Современный жилой комплекс"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Краснодар · ул. Уральская, 75/1</p>
+        <h1 id="hero-title" class="hero__title">Квартиры комфорт-класса в доме, где хочется оставаться</h1>
+        <p class="hero__lead">Жилой комплекс «URAL» — спокойная среда, продуманная инфраструктура и архитектура с характером уральских минералов. Подберём планировку под ваш ритм жизни.</p>
+        <div class="hero__cta">
+          <a class="btn btn--large btn--primary" href="#lead">Подобрать квартиру</a>
+          <a class="btn btn--large btn--outline" href="tel:+78002220808">Позвонить</a>
+        </div>
+        <div class="hero__stats" role="list">
+          <div class="stat" role="listitem">
+            <span class="stat__label">Платёж</span>
+            <span class="stat__value">от 20&nbsp;422&nbsp;₽/мес</span>
+            <span class="stat__hint">уточняйте условия в отделе продаж</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__label">Скидка</span>
+            <span class="stat__value">до 10%</span>
+            <span class="stat__hint">при 100% оплате</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__label">Паркинг</span>
+            <span class="stat__value">867 мест</span>
+            <span class="stat__hint">многоуровневый паркинг</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I — Interest -->
+    <section class="section section--light" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section__title">Пространство для жизни с максимальным комфортом</h2>
+        <p class="section__lead">«URAL» объединяет надёжность комфорт-класса, натуральные оттенки в интерьерах парадных и технологичность повседневной среды — от лифтов до благоустройства двора.</p>
+        <ul class="pill-list">
+          <li>Собственный детский сад</li>
+          <li>Двухуровневая парковка</li>
+          <li>Развитая инфраструктура</li>
+          <li>Транспортная доступность</li>
+          <li>Функциональные планировки</li>
+        </ul>
+        <div class="grid-2">
+          <article class="info-card fade-up">
+            <h3 class="h4">Паркинг и гостевые места</h3>
+            <p>Многоуровневый паркинг на 867 мест: 819 м/м в части стилобата и 48 м/м на открытом гостевом паркинге.</p>
+          </article>
+          <article class="info-card fade-up">
+            <h3 class="h4">Архитектура и балконы</h3>
+            <p>Остеклённые балконы, в том числе с панорамным остеклением, формируют узнаваемый силуэт дома.</p>
+          </article>
+          <article class="info-card fade-up">
+            <h3 class="h4">Лифты и колясочные</h3>
+            <p>Три высокоскоростных бесшумных лифта в подъезде. Предусмотрены помещения для колясок и велосипедов.</p>
+          </article>
+          <article class="info-card fade-up">
+            <h3 class="h4">Коммерция на первых этажах</h3>
+            <p>Магазины, кафе, супермаркеты и сервисы рядом с домом — меньше бытовых поездок, больше времени для себя.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D — Desire (акции + преимущества + планировки) -->
+    <section class="section" id="promo" aria-labelledby="promo-title">
+      <div class="container">
+        <h2 id="promo-title" class="section__title">Акции и спецпредложения</h2>
+        <p class="section__lead section__lead--muted">Все акции и предложения не суммируются. Подробности — в отделе продаж.</p>
+        <div class="promo-grid">
+          <article class="promo-card fade-up">
+            <h3 class="h4">Скидка до 10%</h3>
+            <p>Действует при 100% оплате.</p>
+            <a class="text-link" href="#lead">Узнать подробности →</a>
+          </article>
+          <article class="promo-card promo-card--accent fade-up">
+            <h3 class="h4">Готовая отделка в подарок</h3>
+            <p>На 2‑комнатные квартиры.</p>
+            <a class="text-link text-link--on-dark" href="#lead">Узнать подробности →</a>
+          </article>
+          <article class="promo-card fade-up">
+            <h3 class="h4">35&nbsp;000 ₽/м²</h3>
+            <p>Скидка на коммерческие помещения.</p>
+            <a class="text-link" href="#lead">Узнать подробности →</a>
+          </article>
+          <article class="promo-card fade-up">
+            <h3 class="h4">3&nbsp;000 ₽/м²</h3>
+            <p>Для участников СВО.</p>
+            <a class="text-link" href="#lead">Узнать подробности →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="advantages" aria-labelledby="adv-title">
+      <div class="container">
+        <h2 id="adv-title" class="section__title">Преимущества жизни в ЖК</h2>
+        <div class="benefits">
+          <article class="benefit fade-up">
+            <span class="benefit__num" aria-hidden="true">01</span>
+            <h3 class="h4">ЖК для жизни и отдыха</h3>
+            <p>Живите, отдыхайте и заботьтесь о здоровье, не выходя за пределы комплекса.</p>
+          </article>
+          <article class="benefit fade-up">
+            <span class="benefit__num">02</span>
+            <h3 class="h4">Удобное расположение</h3>
+            <p>Деловой центр города, удобная транспортная развязка, выезд в аэропорт и на трассу М4.</p>
+          </article>
+          <article class="benefit fade-up">
+            <span class="benefit__num">03</span>
+            <h3 class="h4">Для бизнеса</h3>
+            <p>Коммерческие помещения для кофеен, магазинов, салонов, медцентров и других форматов.</p>
+          </article>
+          <article class="benefit fade-up">
+            <span class="benefit__num">04</span>
+            <h3 class="h4">Дизайнерские входные группы</h3>
+            <p>Каждая парадная уникальна — цвета уральских камней и самоцветов.</p>
+          </article>
+          <article class="benefit fade-up">
+            <span class="benefit__num">05</span>
+            <h3 class="h4">Благоустройство</h3>
+            <p>Лаконичный европейский стиль и продуманный двор для вечерних прогулок.</p>
+          </article>
+          <article class="benefit fade-up">
+            <span class="benefit__num">06</span>
+            <h3 class="h4">Забота о питомцах</h3>
+            <p>Безопасные зоны для выгула собак на территории комплекса.</p>
+          </article>
+          <article class="benefit benefit--wide fade-up">
+            <span class="benefit__num">07</span>
+            <h3 class="h4">Планировочные решения</h3>
+            <p>Классические планировки: от студий от 23,02 м² до трёхкомнатных до 92,68 м².</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="flats" aria-labelledby="flats-title">
+      <div class="container">
+        <h2 id="flats-title" class="section__title">Выберите свою квартиру</h2>
+        <p class="section__lead">Примеры планировок — актуальную стоимость и наличие сообщит менеджер в течение 15 минут.</p>
+        <div class="tabs" role="tablist" aria-label="Фильтр по комнатности">
+          <button class="tabs__btn is-active" type="button" role="tab" aria-selected="true" data-tab="1">1‑комнатные</button>
+          <button class="tabs__btn" type="button" role="tab" aria-selected="false" data-tab="2">2‑комнатные</button>
+          <button class="tabs__btn" type="button" role="tab" aria-selected="false" data-tab="3">3‑комнатные</button>
+        </div>
+        <div class="flat-panels">
+          <div class="flat-panel is-active" id="panel-1" role="tabpanel">
+            <div class="card-grid">
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Светлая гостиная в квартире" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">1‑комнатная, 36,77 м²</h3><p>Удобная логика кухни‑гостиной и спальни.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Интерьер квартиры с панорамными окнами" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">1‑комнатная, 36,97 м²</h3><p>Сбалансированная площадь для одного или пары.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Гостиная с диваном и декором" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">1‑комнатная, 37,61 м²</h3><p>Больше воздуха в дневной зоне.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Просторная комната в современном стиле" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">1‑комнатная, 47,14 м²</h3><p>Просторная однушка с запасом под хранение.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="flat-panel" id="panel-2" role="tabpanel" hidden>
+            <div class="card-grid">
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Кухня и столовая в квартире" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">2‑комнатная, 61,39 м²</h3><p>Раздельные комнаты и удобная кухня.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Светлая гостиная с высокими потолками" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">2‑комнатная, 61,39 м²</h3><p>Альтернативная планировка того же метража.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Интерьер гостиной премиум-класса" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">2‑комнатная, 61,39 м²</h3><p>Оптимально для семьи с ребёнком.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="flat-panel" id="panel-3" role="tabpanel" hidden>
+            <div class="card-grid">
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Трёхкомнатная квартира, вид на гостиную" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">3‑комнатная, 77,68 м²</h3><p>Три изолированные комнаты и просторная кухня.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Минималистичный интерьер квартиры" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">3‑комнатная, 78,21 м²</h3><p>Комфорт для семьи и домашнего офиса.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Гостиная с деревянными акцентами" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">3‑комнатная, 78,89 м²</h3><p>Больше метража в дневной зоне.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+              <article class="flat-card fade-up">
+                <div class="flat-card__img">
+                  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&amp;fit=crop&amp;w=960&amp;h=720&amp;q=80" alt="Современная квартира с яркими акцентами" width="960" height="720" loading="lazy" decoding="async" />
+                </div>
+                <div class="flat-card__body"><h3 class="h4">3‑комнатная, 79,22 м²</h3><p>Максимум воздуха и света.</p><a class="btn btn--small btn--primary" href="#lead">Узнать стоимость</a></div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="download-cta fade-up">
+          <div>
+            <h3 class="h3">Скачайте презентацию жилого комплекса</h3>
+            <p class="muted">Планировки, инфраструктура и ход строительства — в одном PDF. Ссылка на оригинальный сайт ниже.</p>
+          </div>
+          <a class="btn btn--primary" href="https://avadom-ural.ru" target="_blank" rel="noopener noreferrer">Перейти на avadom-ural.ru</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="location" aria-labelledby="loc-title">
+      <div class="container">
+        <h2 id="loc-title" class="section__title">Инфраструктура рядом</h2>
+        <p class="section__lead">На расстоянии нескольких минут — ТРЦ «СБС Мегамолл», «Галактика», парк «Краснодар», фитнес‑центры и скверы. До детсадов и школ — пять минут.</p>
+        <div class="loc-grid">
+          <ul class="loc-list">
+            <li><strong>Гипермаркет «Ашан»</strong><span>4 минуты на машине</span></li>
+            <li><strong>Детский сад №77</strong><span>5 минут на машине</span></li>
+            <li><strong>Школа №53</strong><span>12 минут пешком</span></li>
+            <li><strong>Городская поликлиника №17</strong><span>7 минут на машине</span></li>
+          </ul>
+          <div class="map-widget fade-up">
+            <h3 class="h4 map-widget__title">ЖК «URAL» на карте</h3>
+            <iframe
+              class="map-widget__frame"
+              src="https://yandex.ru/map-widget/v1/?ll=39.073023%2C45.037757&amp;z=17&amp;pt=39.073023%2C45.037757%2Cpm2rdm&amp;lang=ru_RU"
+              title="ЖК «URAL» на карте — г. Краснодар, ул. Уральская, 87/7"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <p class="map-widget__caption muted">г. Краснодар, ул. Уральская, д. 87/7</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark visit" aria-labelledby="visit-title">
+      <div class="container visit__grid">
+        <div>
+          <h2 id="visit-title" class="section__title section__title--on-dark">Запишитесь на показ</h2>
+          <ol class="visit-steps">
+            <li><span>/01</span> Своими глазами увидите двор, парадные и планировки.</li>
+            <li><span>/02</span> Покажем документацию по ЖК и ответим на вопросы.</li>
+          </ol>
+          <p class="visit__note">Мы подготовим индивидуальную подборку квартир под ваши предпочтения.</p>
+        </div>
+        <div class="quote-block">
+          <blockquote>Ответьте на три вопроса — и мы пришлём варианты планировок с актуальными ценами и акциями.</blockquote>
+          <p class="quote-author">Гайфуллина Регина <span>— менеджер компании</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- A — Action -->
+    <section class="section" id="lead" aria-labelledby="lead-title">
+      <div class="container container--narrow">
+        <h2 id="lead-title" class="section__title">Получите подборку квартир</h2>
+        <p class="section__lead">Оставьте контакты — перезвоним в рабочее время, уточним задачу и отправим предложение.</p>
+        <form class="lead-form" id="lead-form" novalidate>
+          <div class="field">
+            <label for="name">Ваше имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required />
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___‑__‑__" required />
+          </div>
+          <div class="field field--checkbox">
+            <input id="policy" name="policy" type="checkbox" required />
+            <label for="policy">Согласие на обработку персональных данных</label>
+          </div>
+          <div class="field field--checkbox">
+            <input id="ads" name="ads" type="checkbox" required />
+            <label for="ads">Согласие на получение рекламных рассылок</label>
+          </div>
+          <button class="btn btn--large btn--primary" type="submit">Отправить заявку</button>
+          <p class="form-footnote">Нажимая кнопку, вы подтверждаете корректность данных. Это демо‑форма лендинга — для связи также доступен телефон <a class="text-link" href="tel:+78002220808">8 (800) 222‑08‑08</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo logo--invert">URAL</span>
+        <p>Жилой комплекс комфорт-класса в Краснодаре.</p>
+      </div>
+      <div>
+        <h3 class="footer__h">Контакты</h3>
+        <p><a href="tel:+78002220808">8 (800) 222‑08‑08</a></p>
+        <p class="footer__muted">г. Краснодар, ул. Уральская, 75/1</p>
+      </div>
+      <div>
+        <h3 class="footer__h">Навигация</h3>
+        <a href="#advantages">Преимущества</a>
+        <a href="#promo">Акции</a>
+        <a href="#flats">Планировки</a>
+        <a href="#location">Расположение</a>
+      </div>
+      <div>
+        <h3 class="footer__h">Официальный сайт</h3>
+        <p><a href="https://avadom-ural.ru" target="_blank" rel="noopener noreferrer">avadom-ural.ru</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> ЖК «URAL». Информационный лендинг на основе открытых материалов.</p>
+    </div>
+  </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
